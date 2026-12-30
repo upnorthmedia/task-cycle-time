@@ -1,0 +1,20 @@
+{
+  "name": "upnorthmedia",
+  "version": "1.0.0",
+  "title": "Usage Breakdown",
+  "placement": {
+    "x": "left",
+    "y": "top"
+  },
+  "order": 110,
+  "size": "content",
+  "presence": {
+    "code": true
+  },
+  "sql": [
+    "v_task_time_v1",
+    "v_tasks_v1",
+    "v_usage_v1",
+    "v_projects_v1"
+  ]
+}
